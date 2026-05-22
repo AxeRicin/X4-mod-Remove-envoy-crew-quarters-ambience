@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<content id="Remove_envoy_crew_quarters_ambience"
+         name="Remove envoy crew quarters ambience"
+         description="Removes annoying sound effects"
+         version="100"
+         author="AxeRicin"
+         date="2026-05-22"
+         save="false" 
+         enabled="1"
+         >
+
+  <dependency id="ego_dlc_mini_02"/>
+
+</content>
